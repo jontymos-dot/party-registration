@@ -1,0 +1,7 @@
+name: DR Simulation
+on: [workflow_dispatch]
+jobs:
+  dr-sim:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'dr'

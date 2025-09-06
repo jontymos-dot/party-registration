@@ -1,0 +1,3 @@
+# Party Platform — Full Package (Rebuilt)
+
+This package contains scaffolds ...
